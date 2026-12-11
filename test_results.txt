@@ -1,0 +1,11 @@
+test_full_cycle (test_traffic_light.TestController.test_full_cycle) ... ok
+test_never_both_green (test_traffic_light.TestController.test_never_both_green) ... ok
+test_reset (test_traffic_light.TestController.test_reset) ... ok
+test_invalid_n (test_traffic_light.TestCounter.test_invalid_n) ... ok
+test_terminal (test_traffic_light.TestCounter.test_terminal) ... ok
+test_wraps (test_traffic_light.TestCounter.test_wraps) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
